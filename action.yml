@@ -7,7 +7,7 @@ inputs:
     required: false
     default: ${{ github.token }}
   labels:
-    description: The labels' name to be added. Must be separated with line breaks if there're multiple labels.
+    description: The names of labels to add. Must be separated with line breaks if there are multiple labels.
     required: true
   repo:
     description: The owner and repository name. e.g.) Codertocat/Hello-World
